@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-11-29T18:01:55.584500+08:00",
+ "updated_at": "2026-11-29T18:16:47.381440+08:00",
  "desks": [
   {
    "id": "muse-control",
@@ -44,8 +44,8 @@
   },
   {
    "id": "ubuntu-server",
-   "status": "standby",
-   "note": "本次探查未通"
+   "status": "working",
+   "note": "在线 · 双站运行"
   },
   {
    "id": "corp-router",
@@ -60,7 +60,7 @@
   {
    "id": "news",
    "status": "working",
-   "note": "第 362 轮 · 最近提醒 11-29 12:26"
+   "note": "第 363 轮 · 最近提醒 11-29 18:13"
   },
   {
    "id": "jev",
@@ -94,14 +94,14 @@
   }
  ],
  "counts": {
-  "working": 6,
+  "working": 7,
   "deciding": 1,
-  "standby": 5,
+  "standby": 4,
   "waiting": 6
  },
  "next_job": {
   "label": "一手消息快查",
-  "at": "2026-11-29T18:10:00+08:00"
+  "at": "2026-11-29T21:10:00+08:00"
  },
  "market": {
   "spcx": 132.63,
