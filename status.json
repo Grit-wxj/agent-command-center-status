@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-09T00:46:47.729260+08:00",
+ "updated_at": "2026-12-09T01:01:52.093669+08:00",
  "desks": [
   {
    "id": "muse-control",
@@ -44,8 +44,8 @@
   },
   {
    "id": "ubuntu-server",
-   "status": "working",
-   "note": "在线 · 双站运行"
+   "status": "standby",
+   "note": "本次探查未通"
   },
   {
    "id": "corp-router",
@@ -94,9 +94,9 @@
   }
  ],
  "counts": {
-  "working": 7,
+  "working": 6,
   "deciding": 1,
-  "standby": 4,
+  "standby": 5,
   "waiting": 6
  },
  "next_job": {
@@ -104,7 +104,7 @@
   "at": "2026-12-09T06:10:00+08:00"
  },
  "market": {
-  "spcx": 130.6,
+  "spcx": 131.35,
   "spcx_change_pct": 0.0
  }
 }
