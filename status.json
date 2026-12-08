@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-08T23:46:44.995783+08:00",
+ "updated_at": "2026-12-09T00:01:46.060570+08:00",
  "desks": [
   {
    "id": "muse-control",
@@ -44,8 +44,8 @@
   },
   {
    "id": "ubuntu-server",
-   "status": "working",
-   "note": "在线 · 双站运行"
+   "status": "standby",
+   "note": "本次探查未通"
   },
   {
    "id": "corp-router",
@@ -70,12 +70,12 @@
   {
    "id": "premarket",
    "status": "waiting",
-   "note": "周三 12-09 21:30"
+   "note": "今日 21:30"
   },
   {
    "id": "hot",
    "status": "waiting",
-   "note": "每天 12:30 · 下次明日 12:30"
+   "note": "今日 12:30"
   },
   {
    "id": "simular-box",
@@ -94,9 +94,9 @@
   }
  ],
  "counts": {
-  "working": 7,
+  "working": 6,
   "deciding": 1,
-  "standby": 4,
+  "standby": 5,
   "waiting": 6
  },
  "next_job": {
@@ -104,7 +104,7 @@
   "at": "2026-12-09T06:10:00+08:00"
  },
  "market": {
-  "spcx": 131.28,
+  "spcx": 131.38,
   "spcx_change_pct": 0.0
  }
 }
