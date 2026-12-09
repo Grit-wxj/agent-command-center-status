@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-09T23:01:46.462915+08:00",
+ "updated_at": "2026-12-09T23:16:50.230009+08:00",
  "desks": [
   {
    "id": "muse-control",
@@ -14,13 +14,13 @@
   },
   {
    "id": "home-router",
-   "status": "standby",
-   "note": "本次探查未通"
+   "status": "working",
+   "note": "在线 · 运行 2 天"
   },
   {
    "id": "home-disk",
    "status": "standby",
-   "note": "本次探查未通"
+   "note": "已挂载 · 3.6T"
   },
   {
    "id": "phone",
@@ -94,9 +94,9 @@
   }
  ],
  "counts": {
-  "working": 5,
+  "working": 6,
   "deciding": 1,
-  "standby": 6,
+  "standby": 5,
   "waiting": 6
  },
  "next_job": {
@@ -104,7 +104,7 @@
   "at": "2026-12-09T23:30:00+08:00"
  },
  "market": {
-  "spcx": 135.83,
-  "spcx_change_pct": 0.0001
+  "spcx": 138.6,
+  "spcx_change_pct": 0.0
  }
 }
