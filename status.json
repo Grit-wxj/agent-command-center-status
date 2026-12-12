@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-12T10:16:45.369368+08:00",
+ "updated_at": "2026-12-12T10:32:02.376138+08:00",
  "desks": [
   {
    "id": "muse-control",
@@ -105,6 +105,6 @@
  },
  "market": {
   "spcx": 144.56,
-  "spcx_change_pct": 0.0384
+  "spcx_change_pct": -0.0014
  }
 }
