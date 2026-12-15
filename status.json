@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-15T21:16:48.836588+08:00",
+ "updated_at": "2026-12-15T21:31:48.101079+08:00",
  "desks": [
   {
    "id": "muse-control",
@@ -70,7 +70,7 @@
   {
    "id": "premarket",
    "status": "waiting",
-   "note": "今日 21:30"
+   "note": "周三 12-16 21:30"
   },
   {
    "id": "hot",
@@ -100,11 +100,11 @@
   "waiting": 6
  },
  "next_job": {
-  "label": "盘前播报",
-  "at": "2026-12-15T21:30:00+08:00"
+  "label": "Muse 日记",
+  "at": "2026-12-15T23:30:00+08:00"
  },
  "market": {
-  "spcx": 147.17,
-  "spcx_change_pct": 0.0015
+  "spcx": 147.11,
+  "spcx_change_pct": 0.0011
  }
 }
