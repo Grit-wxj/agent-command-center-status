@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T23:16:48.989393+08:00",
+ "updated_at": "2026-12-17T23:31:48.470044+08:00",
  "desks": [
   {
    "id": "muse-control",
@@ -100,11 +100,11 @@
   "waiting": 6
  },
  "next_job": {
-  "label": "Muse 日记",
-  "at": "2026-12-17T23:30:00+08:00"
+  "label": "一手消息快查",
+  "at": "2026-12-18T06:10:00+08:00"
  },
  "market": {
-  "spcx": 150.29,
-  "spcx_change_pct": 0.0
+  "spcx": 149.75,
+  "spcx_change_pct": -0.0003
  }
 }
