@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T18:01:46.376113+08:00",
+ "updated_at": "2026-12-21T18:16:47.533939+08:00",
  "desks": [
   {
    "id": "muse-control",
@@ -14,13 +14,13 @@
   },
   {
    "id": "home-router",
-   "status": "working",
-   "note": "在线 · 运行 13 天"
+   "status": "standby",
+   "note": "本次探查未通"
   },
   {
    "id": "home-disk",
    "status": "standby",
-   "note": "已挂载 · 3.6T"
+   "note": "本次探查未通"
   },
   {
    "id": "phone",
@@ -60,7 +60,7 @@
   {
    "id": "news",
    "status": "working",
-   "note": "第 494 轮 · 最近提醒 12-21 15:11"
+   "note": "第 495 轮 · 最近提醒 12-21 15:11"
   },
   {
    "id": "jev",
@@ -94,17 +94,17 @@
   }
  ],
  "counts": {
-  "working": 6,
+  "working": 5,
   "deciding": 1,
-  "standby": 7,
+  "standby": 8,
   "waiting": 4
  },
  "next_job": {
   "label": "一手消息快查",
-  "at": "2026-12-21T18:10:00+08:00"
+  "at": "2026-12-21T21:10:00+08:00"
  },
  "market": {
-  "spcx": 155.8,
-  "spcx_change_pct": 0.0117
+  "spcx": 155.77,
+  "spcx_change_pct": 0.0115
  }
 }
