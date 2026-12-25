@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T22:46:45.199585+08:00",
+ "updated_at": "2026-12-25T23:01:46.210858+08:00",
  "desks": [
   {
    "id": "muse-control",
@@ -15,7 +15,7 @@
   {
    "id": "home-router",
    "status": "working",
-   "note": "在线 · 运行 17 天"
+   "note": "在线 · 运行 18 天"
   },
   {
    "id": "home-disk",
