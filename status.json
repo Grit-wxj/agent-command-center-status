@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T06:04:56.635454+08:00",
+ "updated_at": "2026-12-31T07:04:58.074415+08:00",
  "desks": [
   {
    "id": "muse-control",
@@ -39,8 +39,8 @@
   },
   {
    "id": "corp-windows",
-   "status": "waiting",
-   "note": "在线 · 等活干"
+   "status": "standby",
+   "note": "本次探查未通"
   },
   {
    "id": "ubuntu-server",
@@ -54,13 +54,13 @@
   },
   {
    "id": "orca",
-   "status": "waiting",
-   "note": "已装 1.4.249 · 等任务"
+   "status": "standby",
+   "note": "随公司 Windows 离线"
   },
   {
    "id": "news",
    "status": "working",
-   "note": "第 550 轮 · 最近提醒 12-30 18:10"
+   "note": "第 551 轮 · 最近提醒 12-31 06:09"
   },
   {
    "id": "jev",
@@ -96,15 +96,15 @@
  "counts": {
   "working": 6,
   "deciding": 1,
-  "standby": 5,
-  "waiting": 6
+  "standby": 7,
+  "waiting": 4
  },
  "next_job": {
-  "label": "一手消息快查",
-  "at": "2026-12-31T06:10:00+08:00"
+  "label": "每日健康关注",
+  "at": "2026-12-31T08:00:00+08:00"
  },
  "market": {
-  "spcx": 150.7,
-  "spcx_change_pct": -0.002
+  "spcx": 150.54,
+  "spcx_change_pct": -0.003
  }
 }
