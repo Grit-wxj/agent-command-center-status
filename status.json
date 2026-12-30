@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T21:04:59.378601+08:00",
+ "updated_at": "2026-12-30T22:04:58.748340+08:00",
  "desks": [
   {
    "id": "muse-control",
@@ -60,7 +60,7 @@
   {
    "id": "news",
    "status": "working",
-   "note": "第 549 轮 · 最近提醒 12-30 18:10"
+   "note": "第 550 轮 · 最近提醒 12-30 18:10"
   },
   {
    "id": "jev",
@@ -70,7 +70,7 @@
   {
    "id": "premarket",
    "status": "waiting",
-   "note": "今日 21:30"
+   "note": "周四 12-31 21:30"
   },
   {
    "id": "hot",
@@ -100,11 +100,11 @@
   "waiting": 6
  },
  "next_job": {
-  "label": "一手消息快查",
-  "at": "2026-12-30T21:10:00+08:00"
+  "label": "Muse 日记",
+  "at": "2026-12-30T23:30:00+08:00"
  },
  "market": {
-  "spcx": 155.19,
-  "spcx_change_pct": 0.0045
+  "spcx": 155.5,
+  "spcx_change_pct": 0.0065
  }
 }
