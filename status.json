@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T22:05:00.384288+08:00",
+ "updated_at": "2026-12-31T23:04:57.819977+08:00",
  "desks": [
   {
    "id": "muse-control",
@@ -15,7 +15,7 @@
   {
    "id": "home-router",
    "status": "working",
-   "note": "在线 · 运行 23 天"
+   "note": "在线 · 运行 24 天"
   },
   {
    "id": "home-disk",
@@ -104,7 +104,7 @@
   "at": "2026-12-31T23:30:00+08:00"
  },
  "market": {
-  "spcx": 150.5,
-  "spcx_change_pct": -0.0033
+  "spcx": 151.57,
+  "spcx_change_pct": -0.0005
  }
 }
